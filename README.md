@@ -4,21 +4,14 @@ I am Asim Aloraini An Electrical Engineering student specialized In electronics 
 In this Project we tried creating a simple and effective model of a water level sensor using Arduino.
 This Project was built through a simple process, the limitation to Arduino actually helped us making our choice. 
 all we needed were 4 simple components:  
-
 1- The sensor  
-
 2- An Led  
-
 3- Resistor   
-
 4- Buzzer  
 
 The Idea was simple; we decided that we will have three different levels for the water   
-
 *- Low Level  
-
 *- Medium Level  
-
 *- Full Level  
 
 so you can tell that through the sensor we will put it in a water cup, we will fill the cup and the sensor will test the levels.
