@@ -16,6 +16,8 @@ so you can tell that through the sensor we will put it in a water cup, we will f
 from this point we decided that three different colors Led will be used each is assigned to a certain level, a series resistor was add to avoid overloading the led and malfunctioning it.
 The Last Part was the Buzzer we assigned to the full Level; it's supposed to notify the user that the cup is full if he wasn't paying attention.
 All other details are included in the report
+the code is done through Arduino IDE 
+the Simulation was done through Tinker Cad 
 For me I was responsible for Documentation , Simulation and Implementation. 
 The Project was done by:
 1- Asim Aloraini
