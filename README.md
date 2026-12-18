@@ -1,4 +1,4 @@
-# Arduino-Water-Level-Sensor
+# Water-Level-Sensor
 This is A Project Done By Three Students In Electronics I course 
 I am Asim Aloraini An Electrical Engineering student specialized In electronics and Communications. 
 In this Project we tried creating a simple and effective model of a water level sensor using Arduino.
